@@ -1,0 +1,17 @@
+.git
+.venv
+data
+mlruns
+artifacts
+work
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.pt
+*.pth
+*.jpg
+*.jpeg
+*.png
+*.npz
+*.npy
+.env

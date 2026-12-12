@@ -1,0 +1,12 @@
+services:
+  tests:
+    build: .
+    network_mode: none
+    command: python -m pytest -q
+  train:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./mlruns:/app/mlruns
+      - ./artifacts:/app/artifacts
+    command: python -m defects.train

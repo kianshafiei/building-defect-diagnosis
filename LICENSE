@@ -1,0 +1,13 @@
+Non-commercial use only
+
+Original project code and locally generated trained weights are provided under
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+Copyright 2026 kianshafiei.
+Full licence: https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+The dacl10k dataset is not included. Its authors are Johannes Flotzinger,
+Philipp J. Rösch and Thomas Braml (WACV 2024), and its separate CC BY-NC 4.0
+terms continue to apply. See README.md for attribution, citation and source.
+
+Third-party software and pretrained encoder weights retain their own terms.
+No warranty or suitability for structural inspection or safety decisions is given.

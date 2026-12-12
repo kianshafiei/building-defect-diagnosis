@@ -1,0 +1,17 @@
+.venv/
+data/
+mlruns/
+artifacts/
+work/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+*.pt
+*.pth
+*.jpg
+*.jpeg
+*.png
+*.npz
+*.npy
