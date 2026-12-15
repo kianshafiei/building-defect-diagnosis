@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "image_size": 384,
+  "revision": "7aa4a3e6fd8818d94bdf51b9d02ea0443808f68b",
+  "annotation_sha256": "329e842ee83c700c3717b629ea199faa7a9d3451b2d5fff5923b5f44e8abc588",
+  "classes": [
+    "Crack",
+    "Spalling",
+    "Efflorescence",
+    "Rust",
+    "Wetspot",
+    "ExposedRebars"
+  ],
+  "preparation_seconds": 114.75972420000471,
+  "splits": {
+    "train": {
+      "count": 360,
+      "class_image_counts": {
+        "Crack": 87,
+        "Spalling": 165,
+        "Efflorescence": 83,
+        "Rust": 175,
+        "Wetspot": 49,
+        "ExposedRebars": 41
+      },
+      "source_splits": [
+        "train"
+      ]
+    },
+    "val": {
+      "count": 72,
+      "class_image_counts": {
+        "Crack": 19,
+        "Spalling": 33,
+        "Efflorescence": 15,
+        "Rust": 35,
+        "Wetspot": 9,
+        "ExposedRebars": 9
+      },
+      "source_splits": [
+        "train"
+      ]
+    },
+    "test": {
+      "count": 72,
+      "class_image_counts": {
+        "Crack": 21,
+        "Spalling": 27,
+        "Efflorescence": 17,
+        "Rust": 33,
+        "Wetspot": 13,
+        "ExposedRebars": 6
+      },
+      "source_splits": [
+        "validation"
+      ]
+    }
+  }
+}

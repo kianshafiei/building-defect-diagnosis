@@ -1,0 +1,50 @@
+{
+  "findings": [
+    {
+      "defect_type": "Crack",
+      "present": false,
+      "area_percent": 0.0,
+      "confidence": null
+    },
+    {
+      "defect_type": "Spalling",
+      "present": true,
+      "area_percent": 4.6215057373046875,
+      "confidence": 0.6062334775924683
+    },
+    {
+      "defect_type": "Efflorescence",
+      "present": true,
+      "area_percent": 2.344258626302083,
+      "confidence": 0.5375643968582153
+    },
+    {
+      "defect_type": "Rust",
+      "present": true,
+      "area_percent": 17.672348022460938,
+      "confidence": 0.5356035828590393
+    },
+    {
+      "defect_type": "Wetspot",
+      "present": true,
+      "area_percent": 19.23955281575521,
+      "confidence": 0.5624915957450867
+    },
+    {
+      "defect_type": "ExposedRebars",
+      "present": false,
+      "area_percent": 0.0,
+      "confidence": null
+    }
+  ],
+  "elapsed_seconds": 0.622761000005994,
+  "notice": "Non-commercial research demo. Confidence is uncalibrated; human review required. Area is image-pixel fraction, not physical damage area; classes can overlap.",
+  "command_wall_seconds": 14.640784299990628,
+  "image_name": "dacl10k_v2_validation_0001.jpg",
+  "run_id": "625c9cb3053d4506ab9a181ee1f2268d",
+  "verified_mask_shape": [
+    6,
+    768,
+    1024
+  ]
+}

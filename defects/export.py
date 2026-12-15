@@ -90,6 +90,11 @@ def main():
             indent=2,
         )
     )
+    readme = Path("README.md")
+    marker = "<!-- MLFLOW_RESULTS -->"
+    base = readme.read_text(encoding="utf-8").split(marker)[0].rstrip()
+    readme.write_text(base + "\n\n" + marker + "\n## Measured MLflow results\n\n"
+                      + "\n".join(table) + "\n", encoding="utf-8")
     print("\n".join(table))
 
 

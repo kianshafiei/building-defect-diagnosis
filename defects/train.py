@@ -4,6 +4,8 @@ import argparse
 import json
 import platform
 import random
+import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -108,6 +110,12 @@ def train_run(config, root, epochs=8, seed=42, threads=4, max_seconds=3000):
     mlflow.set_experiment(EXPERIMENT)
     with mlflow.start_run(run_name=config["name"]) as run:
         run_id = run.info.run_id
+        mlflow.log_text(
+            subprocess.check_output([sys.executable, "-m", "pip", "freeze"], text=True),
+            "environment/pip-freeze.txt",
+        )
+        for source in ("train.py", "model.py", "data.py", "metrics.py", "infer.py"):
+            mlflow.log_artifact(str(Path(__file__).parent / source), "source")
         out = Path("artifacts") / run_id
         out.mkdir(parents=True, exist_ok=True)
         mlflow.log_params(
